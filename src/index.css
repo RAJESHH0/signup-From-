@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+
+  --color-paper: #fafaf8;
+  --color-panel: #ffffff;
+  --color-ink: #141a26;
+  --color-ink-soft: #121826;
+  --color-slate: #5b6472;
+  --color-slate-light: #8a93a3;
+  --color-line: #ddd7cc;
+  --color-brass: #b8853b;
+  --color-brass-dark: #9a6d2e;
+  --color-brass-bg: #f4e9d8;
+  --color-forest: #3f7a5c;
+  --color-forest-bg: #e6f0ea;
+  --color-rust: #ab4435;
+  --color-rust-bg: #f7e9e6;
+
+  --color-dark-bg: #0e1420;
+  --color-dark-panel: #161d2c;
+  --color-dark-ink: #ece8df;
+  --color-dark-slate: #9aa3b2;
+  --color-dark-line: #2a3245;
+  --color-dark-brass: #d0a157;
+}
+
+:root {
+  color-scheme: light dark;
+}
+
+body {
+  margin: 0;
+  background-color: var(--color-paper);
+  color: var(--color-ink);
+}
+
+@media (prefers-color-scheme: dark) {
+  body {
+    background-color: var(--color-dark-bg);
+    color: var(--color-dark-ink);
+  }
+}
+
+#root {
+  min-height: 100svh;
+}
+
+/* a faint ruled-ledger line texture for the brand panel */
+.ledger-rule {
+  background-image: repeating-linear-gradient(
+    to bottom,
+    transparent,
+    transparent 27px,
+    rgba(255, 255, 255, 0.055) 28px
+  );
+}
